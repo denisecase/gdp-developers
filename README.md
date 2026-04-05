@@ -153,7 +153,6 @@ Client Team 7
 4. Bhaskar-Rajeshwari   <https://github.com/Bhaskar2909/fsa-group4> 
 5. RohithA-Raju  <https://github.com/nrajubn/Full-Stack-App> 
 6. Swaroop-Krishna  <https://github.com/Krishna-Koyyalamudi/group-6-full-stack-app> 
-7. Puneeth-Sai   <https://github.com/Puneeth159/fsa-group-7> 
 8. Sudheera-Sumana  <https://github.com/sumana-reddy/FSA-group8> 
 9. Yashwanth-Pruthvi  <https://github.com/pruthvi-naskanti/The-Hunt-FSA9> 
 10. Sumanth-Chandu  <https://github.com/Chandupolisetty/Locandyy> 
@@ -173,7 +172,6 @@ Client Team 7
 
 ## Spring 2021 - Section 3 - Attendance Group A
 
-1. [Puneeth Annam](https://github.com/Puneeth159)
 1. [Rohith Avisakula](https://github.com/Avisakula123)
 1. [Raju Boddu](https://github.com/nrajubn)
 1. [Rohith Chittimalla](https://github.com/rohith0696)
